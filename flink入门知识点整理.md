@@ -1,4 +1,6 @@
 # 水印watermark
-水印的概念在flink里面算一个进阶知识点。在理解了时间窗口timewindow的前提下，使用好watermark是对于精确化实时统计以及flink的进阶必备条件。网上有很多watermark的讲解，但是都是抄来抄去，或者直接翻译外文原理略感生涩，比较好的watermark入门介绍：https://blog.csdn.net/u013560925/article/details/82285631。如果要进阶，一定要读懂这篇文章：https://blog.csdn.net/xorxos/article/details/80715113，里面作者通过自己跑的一个demo，详细讲解了window计算的触发条件，对于真正理解实时计算何时算怎么算有非常大的帮助。
+水印的概念在flink里面算一个进阶知识点。在理解了时间窗口timewindow的前提下，使用好watermark是对于精确化实时统计以及flink的进阶必备条件。网上有很多watermark的讲解，但是都是抄来抄去，或者直接翻译外文原理略感生涩，比较好的watermark入门介绍：https://blog.csdn.net/u013560925/article/details/82285631。
+如果要进阶，一定要读懂这篇文章：https://blog.csdn.net/xorxos/article/details/80715113。
+里面作者通过自己跑的一个demo，详细讲解了window计算的触发条件，对于真正理解实时计算何时算怎么算有非常大的帮助。
 
 # 检查点checkpoint
